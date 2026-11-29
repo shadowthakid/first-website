@@ -1,1 +1,1 @@
-# My Website\n\nFive-page HTML-only website navigation exercise. Open `index.html` in a browser. Keep the folder structure unchanged so relative links resolve correctly. See `LINK-TABLE.md` for the complete link destination table. The email `ajirotutupraise@gmail.com` is a demonstration placeholder.\n
+# My Website is a Five-page HTML-only website navigation exercise. Open `index.html` in a browser.  The email `ajirotutupraise@gmail.com` is a demonstration placeholder.
